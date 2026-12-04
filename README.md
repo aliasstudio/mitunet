@@ -95,8 +95,7 @@ Two datasets are used in this work:
 
 ## **Inference Example**
 
-1.  Download the best model:
-    https://github.com/aliasstudio/mitunet/blob/master/experiments/models/mitunet_finetune_a6_mit_b4_tversky_8864_28E.pth
+1.  Download the [pretrained model](https://github.com/aliasstudio/mitunet/releases/download/weights-v1/mitunet_finetune_a6_mit_b4_tversky_8864_28E.pth).
 2.  Place it into `experiments/models/` (or adjust the path).
 3.  Run:
 
